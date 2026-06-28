@@ -1,0 +1,12 @@
+{
+  "name": "my-ai-capabilities-1.0",
+  "subsets": [
+    {
+      "name": "example-skill",
+      "version": "1.0",
+      "description": "Eval tests for example-skill — validates diagnostic workflow and error matching",
+      "datasetPath": "./skill-evals/example-skill",
+      "defaultJudge": "cli"
+    }
+  ]
+}

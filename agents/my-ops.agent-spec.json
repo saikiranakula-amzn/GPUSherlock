@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1",
+  "name": "my-ops",
+  "config": {
+    "description": "Agent configuration for GPU operations tasks"
+  },
+  "dependencies": {
+    "context": {
+      "contextNames": ["example-context*"]
+    },
+    "skills": {
+      "skillNames": ["example-skill"]
+    }
+  },
+  "clientConfig": {
+    "tools": [
+      "read",
+      "write",
+      "shell"
+    ],
+    "allowedTools": [
+      "read"
+    ]
+  }
+}

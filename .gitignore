@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+tests/skill-evals/artifacts/
+tests/skill-evals/reports/
+tests/agent-evals/artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+
+# Secrets / Keys
+*.pem
+*.key
+
+# Build
+build/
+dist/

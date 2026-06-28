@@ -1,0 +1,9 @@
+{
+  "name": "gpusherlock",
+  "version": "0.1.0",
+  "description": "GPU diagnostics and troubleshooting plugin for AI coding agents",
+  "publisher": "gpusherlock",
+  "skills": [
+    "skills/gpu-diagnostics"
+  ]
+}

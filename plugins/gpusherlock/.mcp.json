@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gpu-tools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@anthropic/mcp-server-shell"
+      ]
+    }
+  }
+}

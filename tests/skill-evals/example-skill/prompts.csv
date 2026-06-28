@@ -1,0 +1,5 @@
+id,should_trigger,prompt
+test-01,true,"My service is returning connection refused errors. Can you help?"
+test-02,true,"I'm getting permission denied when accessing the resource"
+test-03,true,"Requests are timing out after 30 seconds"
+test-04,false,"How do I create a new project from scratch?"
